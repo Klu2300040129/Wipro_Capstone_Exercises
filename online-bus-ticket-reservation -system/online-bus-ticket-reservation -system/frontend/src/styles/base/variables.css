@@ -1,0 +1,38 @@
+/* ==========================================
+   DESIGN SYSTEM VARIABLES & THEME TOKENS
+   ========================================== */
+:root {
+    --brand-primary: #d83148;
+    --brand-primary-dark: #b91c34;
+    --brand-secondary: #0f172a;
+    --brand-accent: #f59e0b;
+    --brand-success: #059669;
+    --brand-success-bg: #ecfdf5;
+    --brand-danger: #dc2626;
+    --brand-danger-bg: #fef2f2;
+    --brand-info: #2563eb;
+    --brand-info-bg: #eff6ff;
+
+    --bg-page: #f4f6fa;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1f5f9;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --text-inverse: #ffffff;
+
+    --border-light: #e2e8f0;
+    --border-medium: #cbd5e1;
+
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.14);
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-full: 9999px;
+
+    --max-width: 1220px;
+}

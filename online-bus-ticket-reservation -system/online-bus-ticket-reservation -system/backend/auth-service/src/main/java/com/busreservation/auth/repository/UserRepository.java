@@ -1,0 +1,21 @@
+// ==========================================================================
+// USER REPOSITORY
+// Spring Data JPA repository for User authentication records
+// ==========================================================================
+package com.busreservation.auth.repository;
+
+import com.busreservation.auth.model.Role;
+import com.busreservation.auth.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface UserRepository extends JpaRepository<User, Long> {
+
+    Optional<User> findByEmail(String email);
+
+    boolean existsByEmail(String email);
+
+    List<User> findByRole(Role role);
+}
