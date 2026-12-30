@@ -1,0 +1,25 @@
+# Maven / Java build outputs
+**/target/
+*.class
+*.jar
+*.war
+
+# Node / Vite / Angular build outputs
+**/node_modules/
+**/dist/
+**/.angular/
+
+# IDE & editor folders
+**/.vscode/
+**/.idea/
+*.iml
+**/.classpath
+**/.project
+**/.settings/
+
+# Tooling & runtime artifacts
+**/.github/modernize/
+**/logs/
+*.log
+.DS_Store
+Thumbs.db
